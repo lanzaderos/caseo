@@ -22,7 +22,7 @@ services:
       - "${CASEO_BIND:-127.0.0.1}:${CASEO_PORT:-4000}:4000"
 
   db:
-    image: postgres:18.7-alpine
+    image: postgres:19.0-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: caseo
